@@ -67,16 +67,6 @@ class HomeScreen extends StatelessWidget {
             ),
           ],
         ),
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceAround,
-          children: [
-            _statItem('Total', provider.totalCount.toString()),
-            _divider(),
-            _statItem('Active', provider.activeCount.toString()),
-            _divider(),
-            _statItem('Done', provider.completedCount.toString()),
-          ],
-        ),
       ),
     );
   }
